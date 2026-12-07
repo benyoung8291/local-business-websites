@@ -24,7 +24,7 @@ Formspree endpoint: https://formspree.io/f/xbgogzjr. Expected recipient: benjami
 
 ## Search
 
-Fifteen indexable pages plus a 404, unique titles and descriptions, canonical URLs, structured data and XML sitemap. Eight substantive guides are accessible through contextual service links and the footer, with no crowded main navigation. No hidden keyword pages, fake reviews or fabricated client results. The $80,000 figure is annual subscription spend removed in Ben’s own business, not a claim of net savings after development/hosting costs.
+Sixteen indexable pages plus a 404, unique titles and descriptions, canonical URLs, structured data and XML sitemap. Eight substantive guides are accessible through contextual service links and the footer, with no crowded main navigation. No hidden keyword pages, fake reviews or fabricated client results. The $80,000 figure is annual subscription spend removed in Ben’s own business, not a claim of net savings after development/hosting costs.
 
 ## Character choreography
 
@@ -40,11 +40,11 @@ The header uses the same clear “Talk to Ben” CTA at every width. Phone conta
 
 ## First impression
 
-The opening leads with the customer's problem: “Stop losing hours to business admin.” It identifies Melbourne small businesses and trades, explains the offer in plain language, and places a direct enquiry CTA and Ben's own $80k annual subscription proof before the artwork. The next section recognises everyday double-handling and provides a three-step plan: show one slow task, agree a practical first fix, then build and test it together. The enquiry form explains what happens after sending. The proof is explicitly Ben's experience, not a guaranteed customer result. All opening content is immediately visible without waiting for animation.
+The opening addresses business owners who hear about AI but feel unsure where to start. “AI is moving fast. Let’s make it work for you.” leads into a personal meeting with Ben, practical implementation, lower costs and more enquiries. SEO and AI search visibility have a prominent homepage section and dedicated service page. Page-one rankings and inclusion in AI answers are goals rather than guarantees. The contact form, FAQs, metadata, shared footer and social artwork reflect this positioning.
 
 ## Search optimisation and publication
 
-The homepage targets AI consulting for Melbourne small businesses. Three service pages cover systems integration, AI workflow automation and custom business apps. Eight supporting guides answer informational questions, including trade workflows, reducing admin, costs and changing job management software. Existing guide URLs are preserved. The service pages are linked from the homepage and footer; guides link to a relevant service and a small set of related reading. All content is static HTML and crawlable without JavaScript.
+The homepage targets practical AI consulting and SEO for Melbourne business owners. Four service pages cover systems integration, AI workflow automation, custom business apps, and SEO and AI search visibility. Eight supporting guides answer informational questions, including trade workflows, reducing admin, costs and changing job management software. Existing guide URLs are preserved. The service pages are linked from the homepage and footer; guides link to a relevant service and a small set of related reading. All content is static HTML and crawlable without JavaScript.
 
 `seo.py` emits connected WebSite, WebPage, Person and Organization entities, with Article and BreadcrumbList nodes for guides and Service nodes for service pages. There is no invented street address, rating, client result or price. Organization is used instead of suggesting eligibility for Google's address-based LocalBusiness feature. The visible FAQs are useful content, not a claim to qualify for FAQ rich results.
 
@@ -73,4 +73,4 @@ Search engine account setup completed on 16 November 2026: Google sitemap accept
 
 ## Social previews and descriptions
 
-Every page has its own search description, shared consistently with Open Graph, Twitter cards and WebPage schema. The 1200×630 JPEG at `/assets/ben-young-social-v2.jpg` uses Ben’s actual photo, the current scribble logo and the customer-focused homepage headline. The new filename avoids reusing the old image URL in social caches. Editable layout: `templates/social-card.html`; render at 1200×630 with the project root served locally, then capture the card as JPEG. Metadata includes image MIME type, dimensions and descriptive alt text. Social platforms may retain existing link previews until they recrawl the page.
+Every page has its own search description, shared consistently with Open Graph, Twitter cards and WebPage schema. The 1200×630 JPEG at `/assets/ben-young-social-v3.jpg` uses Ben’s actual photo, the current scribble logo and the customer-focused homepage headline. The new filename avoids reusing the old image URL in social caches. Editable layout: `templates/social-card.html`; render at 1200×630 with the project root served locally, then capture the card as JPEG. Metadata includes image MIME type, dimensions and descriptive alt text. Social platforms may retain existing link previews until they recrawl the page.

@@ -37,7 +37,7 @@ def entities(origin, email):
     return [
         {'@type': 'WebSite', '@id': origin + '/#website', 'url': origin + '/', 'name': 'Ben Young', 'alternateName': 'Ben Young AI Consulting', 'inLanguage': 'en-AU', 'publisher': {'@id': origin + '/#business'}},
         {'@type': 'Person', '@id': origin + '/#ben', 'name': 'Ben Young', 'url': origin + '/#my-story', 'image': origin + '/assets/ben-young-photo.webp', 'jobTitle': 'Business owner and AI consultant', 'worksFor': {'@id': origin + '/#business'}},
-        {'@type': 'Organization', '@id': origin + '/#business', 'name': 'Ben Young', 'url': origin + '/', 'email': email, 'logo': origin + '/assets/favicon.svg', 'founder': {'@id': origin + '/#ben'}, 'areaServed': {'@type': 'City', 'name': 'Melbourne'}, 'description': 'AI consulting, systems integration, workflow automation and custom business apps for Melbourne small businesses and trades.', 'contactPoint': {'@type': 'ContactPoint', 'email': email, 'contactType': 'enquiries', 'availableLanguage': 'English'}},
+        {'@type': 'Organization', '@id': origin + '/#business', 'name': 'Ben Young', 'url': origin + '/', 'email': email, 'logo': origin + '/assets/favicon.svg', 'founder': {'@id': origin + '/#ben'}, 'areaServed': {'@type': 'City', 'name': 'Melbourne'}, 'description': 'Practical AI consulting, workflow automation, custom business apps, SEO and AI search visibility for Melbourne business owners.', 'contactPoint': {'@type': 'ContactPoint', 'email': email, 'contactType': 'enquiries', 'availableLanguage': 'English'}},
     ]
 
 def graph(origin, email, path, title, description, dates, extra=None):

@@ -280,3 +280,12 @@ h1,h2,h3{text-wrap:balance}
 [data-analytics-preferences][hidden]{display:none!important}
 [data-analytics-preferences]{border:0;padding:0;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 [data-analytics-preferences]:focus-visible{outline:3px solid #6380eb;outline-offset:3px}
+
+/* Give the search offer the same prominence as practical AI help. */
+.search-outcomes{background:#ffe877;border-radius:40px;padding:clamp(28px,4vw,56px);color:#252921}
+.search-outcomes h3{font-size:clamp(30px,3.4vw,46px);line-height:1.08;letter-spacing:-1.5px;margin:20px 0 30px}
+.search-outcomes ul{list-style:none;padding:0;margin:0}
+.search-outcomes li{padding:20px 0;border-top:1px solid #25292133}
+.search-outcomes strong,.search-outcomes li span{display:block}
+.search-outcomes strong{font-size:22px;margin-bottom:6px}
+.search-outcomes p,.search-outcomes li span{font-size:17px;line-height:1.5}

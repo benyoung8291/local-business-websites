@@ -1,6 +1,64 @@
 """Customer-facing service pages and supporting search content. No invented prices or results."""
 
 SERVICES = [
+{'slug': 'seo-ai-search',
+ 'name': 'SEO & AI search visibility',
+ 'title': 'SEO & AI Search Optimisation Melbourne | Ben Young',
+ 'heading': 'Get found by people who need what you do.',
+ 'description': 'Attract more inbound enquiries with SEO and AI search optimisation. Ben Young helps Melbourne '
+                'businesses improve visibility in Google, ChatGPT and AI answers.',
+ 'intro': 'Getting your business found is my superpower. I help business owners improve their visibility on Google and '
+          'in AI search answers, then turn that attention into enquiries. We start with your customers, your services '
+          'and the work you want more of.',
+ 'guide': None,
+ 'body': '<h2>Your next customer needs to find you first</h2>\n'
+         '<p>You can be excellent at what you do and still be hard to find online. I work on the path from someone '
+         'searching for help to finding your business, understanding why you’re a good fit and getting in touch.</p>\n'
+         '<h2>SEO with page one as the goal</h2>\n'
+         '<p>I optimise websites to compete for page-one Google rankings on searches that matter to the business. We '
+         'focus on the services you want to sell and the places you serve, then improve your website’s content, '
+         'structure and technical foundations around those opportunities.</p>\n'
+         '<p>The measure of success is the quality of the enquiries coming in, alongside search visibility and '
+         'traffic. A busy website should help you build a better business.</p>\n'
+         '<h2>Help customers discover you through AI answers</h2>\n'
+         '<p>I also help improve your chances of being found when people ask ChatGPT and other AI search tools about '
+         'services like yours. That means making your services, experience and business details clear, supporting '
+         'claims with real evidence and answering the questions your customers actually ask.</p>\n'
+         '<p>For Google’s AI search features, the foundations of good SEO still matter. Google explains this in its <a '
+         'href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">guide to optimising for '
+         'generative AI search</a>. I focus on useful, accessible information that represents your business '
+         'accurately.</p>\n'
+         '<h2>What we can work on together</h2>\n'
+         '<ul><li><strong>Find the right opportunities.</strong> Understand what your ideal customers search for and '
+         'which services you want more enquiries about.</li><li><strong>Improve your service pages.</strong> Make it '
+         'clear what you do, who you help, where you work and why someone should choose you.</li><li><strong>Fix the '
+         'foundations.</strong> Review whether search engines can access your important pages, how they connect and '
+         'how they work on a phone.</li><li><strong>Show your experience.</strong> Bring genuine project examples, '
+         'useful answers and accurate business information into your content.</li><li><strong>Make getting in touch '
+         'easy.</strong> Give visitors clear next steps and a straightforward enquiry process.</li><li><strong>Measure '
+         'useful progress.</strong> Review search performance, relevant traffic and enquiries to guide the next '
+         'improvements.</li></ul>\n'
+         '<h2>A conversation, then a clear plan</h2>\n'
+         '<p>Show me your website and tell me about the customers you’d like to attract. I’ll review where you are '
+         'now, explain the opportunities in plain English and recommend a practical starting point. We agree the scope '
+         'and cost before work begins.</p>\n'
+         '<p>If handling more enquiries would put pressure on your team, we can also look at <a '
+         'href="/services/ai-workflow-automation/">AI workflows</a> and <a '
+         'href="/services/business-systems-integration/">connected systems</a> to make the work behind each enquiry '
+         'easier.</p>',
+ 'faqs': [('Can you guarantee page-one rankings or a mention in ChatGPT?',
+           'No one can control those results. Page one is a goal we work towards for relevant searches. AI answers '
+           'also vary by question and platform. I focus on improving the things we can control and measuring progress '
+           'honestly.'),
+          ('Does AI search optimisation mean adding a chatbot to my site?',
+           'No. This service is about helping people discover your business through answers from ChatGPT and other AI '
+           'search tools. It works alongside improving your visibility in Google search.'),
+          ('Do I need a new website?',
+           'Not necessarily. We’ll review your current site first. Clearer content, stronger service pages and '
+           'technical improvements may be the right starting point.'),
+          ('How long does it take?',
+           'That depends on your starting point, competition and the work required. Search visibility builds over '
+           'time. We’ll agree priorities and review progress without promising an overnight result.')]},
     {
         'slug': 'business-systems-integration',
         'name': 'Business systems integration',
@@ -31,9 +89,9 @@ SERVICES = [
         'slug': 'ai-workflow-automation',
         'name': 'AI workflow automation',
         'title': 'AI Workflow Automation Melbourne | Ben Young',
-        'heading': 'Less repetitive admin. More time for the actual job.',
+        'heading': 'You don’t need to understand AI to benefit from it.',
         'description': 'Spend less time on reports, enquiries and repetitive admin. Ben Young builds practical AI workflows for Melbourne small businesses and trades. Start with one task.',
-        'intro': 'If the work is finished but the paperwork keeps you at your desk, there may be a better handover. I build practical AI workflows for Melbourne businesses, with your team checking the parts that matter.',
+        'intro': 'Hearing about what other businesses are doing with AI but unsure where to start? I’ll meet with you, learn how your business works and find practical ways to reduce repetitive work. Then I’ll help build and test the solution with your team.',
         'guide': 'ai-workflow-automation',
         'body': '''<h2>Make one recurring task easier</h2>
 <p>AI is useful when it has a clear job to do. A first project might prepare a draft report from site notes, extract the details from an enquiry or organise incoming information for the office. We start with the task that takes too long and define what a useful result looks like.</p>
@@ -135,9 +193,23 @@ EXTRA_GUIDES = [
 <p>I help Melbourne small businesses <a href="/services/business-systems-integration/">connect their systems</a>, <a href="/services/ai-workflow-automation/">automate repetitive admin</a> and <a href="/services/custom-business-apps/">build custom tools</a>. We can start with one task over a coffee or call. You don’t need to know which technology you need; bring the part of the working day you want to improve.</p>'''),
 ]
 
-HOME_FAQS = [
-    ('Where do I start if I know AI could help but don’t know how?', 'Start with one task that takes too long: copying job details, preparing reports or sorting enquiries. Show me how it works today. I’ll help you work out whether AI, a connection between systems or a small custom tool is a practical fit.'),
-    ('Do I have to replace my existing software?', 'No. Connecting the software you already use may solve the problem. A custom app is an option when the current setup keeps forcing your team into workarounds.'),
-    ('What will it cost?', 'The systems involved, the scope of the change and ongoing support determine the cost. We agree the work and its cost before starting. The guide to <a href="/guides/ai-consulting-cost/">AI consulting costs</a> explains what to compare.'),
-    ('Can we meet in Melbourne?', 'Yes. I’m based in Melbourne and happy to meet for coffee to talk through your business. We can also start with a call. <a href="/#contact">Tell me what’s taking too long</a>.'),
-]
+HOME_FAQS = [('I feel behind with AI. Do I need to understand it before we talk?',
+  'No. You know your business; I’ll help with the technology. Tell me what’s frustrating you or what you’d like to '
+  'improve. I’ll explain the options in plain English and help you find a sensible first step.'),
+ ('What happens when we meet?',
+  'We talk about how your business works, what takes too much time, where costs are adding up and whether you want '
+  'more enquiries. I’ll help identify opportunities and recommend where to start. You don’t need a technical brief.'),
+ ('Can you help me get more leads as well as save time?',
+  'Yes. SEO and AI search visibility are a core part of what I do. I optimise websites to compete for page one on '
+  'Google and improve their chances of appearing in ChatGPT and other AI answers, with inbound enquiries as the goal. '
+  '<a href="/services/seo-ai-search/">Explore SEO and AI search</a>.'),
+ ('Do I have to replace my existing software?',
+  'No. We start with what you already use. Connecting your tools or improving one repetitive task may be enough. A '
+  'custom app is an option when it makes practical and financial sense.'),
+ ('What will it cost?',
+  'That depends on what your business needs. We agree the scope, costs and what we’re aiming to improve before '
+  'starting. For AI projects, we also consider ongoing software and support costs. <a '
+  'href="/guides/ai-consulting-cost/">Read the AI consulting cost guide</a>.'),
+ ('Can we meet in person?',
+  'Yes. I’m based in Melbourne and happy to meet for coffee to discuss your business. We can also work together over a '
+  'call wherever you’re based. <a href="/#contact">Start a conversation</a>.')]

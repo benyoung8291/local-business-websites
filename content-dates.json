@@ -1,23 +1,23 @@
 {
   "/": {
-    "hash": "23b4769058f06ea9fcd3447931847f541ab0b451615cfb3bea01dfb89c69945f",
+    "hash": "b4ff72d7f93cc6f133371a46184af255a956f418bf8f6d3946af120fb10a591f",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-11-16T07:14:00+00:00"
+    "modified": "2026-12-07T12:12:34+00:00"
   },
   "/services/business-systems-integration/": {
-    "hash": "2efd8303ae8bda45707cbe6ee60f1701c23d7461a5b20c9fb7b2aa0cf4d3bb61",
+    "hash": "8cbc4b92ca1fd34a5e7cf799d1909bda6e37cdfeadb2333fdd8eb9ac9de3171f",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-11-16T07:14:00+00:00"
+    "modified": "2026-12-07T12:12:34+00:00"
   },
   "/services/ai-workflow-automation/": {
-    "hash": "c274789a44894162b70e52b34b68d3a09e08ca6c82e2fbf6e6ebcf935c7d044a",
+    "hash": "affd44396228ae28952e618d167f42809f98ae3363474f4ebf341a237a16d74a",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-11-16T07:14:00+00:00"
+    "modified": "2026-12-07T12:12:34+00:00"
   },
   "/services/custom-business-apps/": {
-    "hash": "5e54d547d93c4d96f69ca915d73abd22eb54bf1190a2ae7466cf4de5db4c6dc9",
+    "hash": "056c3a372c1ef97f4ddf644e5a5f8dde1667842b731d3638d2ecbd8f2030e85c",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-11-16T07:14:00+00:00"
+    "modified": "2026-12-07T12:12:34+00:00"
   },
   "/guides/getting-started-with-ai/": {
     "hash": "e79992b0b9f53601b65931a10c5c7b6e86816312d11f8cab306860a91cb8cfe1",
@@ -78,5 +78,10 @@
     "hash": "62a1fd54ea7586e39f5d8e106812ba1dad1bf0f85b7502fa5973caa96787fa77",
     "published": "2026-11-16T06:06:50+00:00",
     "modified": "2026-11-16T07:14:00+00:00"
+  },
+  "/services/seo-ai-search/": {
+    "hash": "c54a0b05cce3172c02e4893b2e5d904926ebfc80de5a512c063870a0f9b824c8",
+    "published": "2026-12-07T12:12:34+00:00",
+    "modified": "2026-12-07T12:12:34+00:00"
   }
 }
