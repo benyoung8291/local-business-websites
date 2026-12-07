@@ -289,3 +289,5 @@ h1,h2,h3{text-wrap:balance}
 .search-outcomes strong,.search-outcomes li span{display:block}
 .search-outcomes strong{font-size:22px;margin-bottom:6px}
 .search-outcomes p,.search-outcomes li span{font-size:17px;line-height:1.5}
+
+.starting-guides{padding-top:65px}.starting-guides>h2{font-size:clamp(34px,4.5vw,54px);margin-top:20px}.starting-guides .guide-grid{padding-top:32px;grid-template-columns:repeat(3,minmax(0,1fr))}.starting-guides h3{font-size:28px;line-height:1.12;margin-bottom:20px}.starting-guides .guide-item{padding:30px}.starting-guides .text-link{display:inline-block;margin-top:20px}@media(max-width:850px){.starting-guides .guide-grid{grid-template-columns:1fr}.starting-guides{padding-top:44px}}

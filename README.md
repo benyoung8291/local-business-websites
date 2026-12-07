@@ -24,7 +24,7 @@ Formspree endpoint: https://formspree.io/f/xbgogzjr. Expected recipient: benjami
 
 ## Search
 
-Sixteen indexable pages plus a 404, unique titles and descriptions, canonical URLs, structured data and XML sitemap. Eight substantive guides are accessible through contextual service links and the footer, with no crowded main navigation. No hidden keyword pages, fake reviews or fabricated client results. The $80,000 figure is annual subscription spend removed in Ben’s own business, not a claim of net savings after development/hosting costs.
+Eighteen indexable pages plus a 404, unique titles and descriptions, canonical URLs, structured data and XML sitemap. Eight substantive guides are accessible through contextual service links and the footer, with no crowded main navigation. No hidden keyword pages, fake reviews or fabricated client results. The $80,000 figure is annual subscription spend removed in Ben’s own business, not a claim of net savings after development/hosting costs.
 
 ## Character choreography
 
@@ -44,7 +44,7 @@ The opening addresses business owners who hear about AI but feel unsure where to
 
 ## Search optimisation and publication
 
-The homepage targets practical AI consulting and SEO for Melbourne business owners. Four service pages cover systems integration, AI workflow automation, custom business apps, and SEO and AI search visibility. Eight supporting guides answer informational questions, including trade workflows, reducing admin, costs and changing job management software. Existing guide URLs are preserved. The service pages are linked from the homepage and footer; guides link to a relevant service and a small set of related reading. All content is static HTML and crawlable without JavaScript.
+The homepage targets practical AI consulting and SEO for Melbourne business owners. Four service pages cover systems integration, AI workflow automation, custom business apps, and SEO and AI search visibility. Ten supporting guides answer informational questions, including trade workflows, reducing admin, costs and changing job management software. Existing guide URLs are preserved. The service pages are linked from the homepage and footer; guides link to a relevant service and a small set of related reading. All content is static HTML and crawlable without JavaScript.
 
 `seo.py` emits connected WebSite, WebPage, Person and Organization entities, with Article and BreadcrumbList nodes for guides and Service nodes for service pages. There is no invented street address, rating, client result or price. Organization is used instead of suggesting eligibility for Google's address-based LocalBusiness feature. The visible FAQs are useful content, not a claim to qualify for FAQ rich results.
 
@@ -74,3 +74,7 @@ Search engine account setup completed on 16 November 2026: Google sitemap accept
 ## Social previews and descriptions
 
 Every page has its own search description, shared consistently with Open Graph, Twitter cards and WebPage schema. The 1200×630 JPEG at `/assets/ben-young-social-v3.jpg` uses Ben’s actual photo, the current scribble logo and the customer-focused homepage headline. The new filename avoids reusing the old image URL in social caches. Editable layout: `templates/social-card.html`; render at 1200×630 with the project root served locally, then capture the card as JPEG. Metadata includes image MIME type, dimensions and descriptive alt text. Social platforms may retain existing link previews until they recrawl the page.
+
+## Search-intent targeting — December 2026
+
+`search-targets.json` maps each search intent to its primary page and records the research limits. The homepage targets AI consulting for Melbourne small businesses; the SEO service page targets local SEO consulting and AI search visibility. Existing guide URLs are retained. Two new guides answer how to get found on ChatGPT and why a website is not generating leads, with homepage links and relevant service links. `search_guides.py` holds their content and metadata. Related-reading links prioritise the same service topic. No search-volume or ranking claims are made. Use the existing Search Console and GA4 properties to assess query visibility and qualified enquiries after sufficient data accumulates.

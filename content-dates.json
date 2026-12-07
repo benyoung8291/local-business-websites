@@ -1,8 +1,8 @@
 {
   "/": {
-    "hash": "b4ff72d7f93cc6f133371a46184af255a956f418bf8f6d3946af120fb10a591f",
+    "hash": "896d703b57606a5d43a7d53bb3fae869d459808b93a3acb170efaed55d87b9f8",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-12-07T12:12:34+00:00"
+    "modified": "2026-12-07T12:19:11+00:00"
   },
   "/services/business-systems-integration/": {
     "hash": "8cbc4b92ca1fd34a5e7cf799d1909bda6e37cdfeadb2333fdd8eb9ac9de3171f",
@@ -10,9 +10,9 @@
     "modified": "2026-12-07T12:12:34+00:00"
   },
   "/services/ai-workflow-automation/": {
-    "hash": "affd44396228ae28952e618d167f42809f98ae3363474f4ebf341a237a16d74a",
+    "hash": "3afeed01d92197394a86c4aaec1a78687b0e8d6719a3a2ccd6b654a862678ccc",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-12-07T12:12:34+00:00"
+    "modified": "2026-12-07T12:19:11+00:00"
   },
   "/services/custom-business-apps/": {
     "hash": "056c3a372c1ef97f4ddf644e5a5f8dde1667842b731d3638d2ecbd8f2030e85c",
@@ -20,9 +20,9 @@
     "modified": "2026-12-07T12:12:34+00:00"
   },
   "/guides/getting-started-with-ai/": {
-    "hash": "e79992b0b9f53601b65931a10c5c7b6e86816312d11f8cab306860a91cb8cfe1",
+    "hash": "edf5a6fa22d1886905919a3681c1f8f85324da1a843e817b198bf07da20a6485",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-11-16T07:14:00+00:00"
+    "modified": "2026-12-07T12:19:11+00:00"
   },
   "/guides/ai-for-trade-businesses/": {
     "hash": "8888f743edc1bb44244c70b35369db35a3d6e540a4746ca5afba5bf4b233d5fe",
@@ -50,9 +50,9 @@
     "modified": "2026-11-16T07:14:00+00:00"
   },
   "/guides/ai-consulting-cost/": {
-    "hash": "5a4dcae237745d2542a9ec1cb0aec14df635a037c3310ac433a5d4fe9a777b54",
+    "hash": "59b1760b00c7ee047023145e0698852937e1a2bbe24d73bd675e3dd0634f4a01",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-11-16T07:14:00+00:00"
+    "modified": "2026-12-07T12:19:11+00:00"
   },
   "/guides/reduce-business-admin/": {
     "hash": "f34257909b6545391b330f88a0f0a84942496772f9a120394ecf63846db2c8b2",
@@ -65,9 +65,9 @@
     "modified": "2026-11-16T07:14:00+00:00"
   },
   "/guides/": {
-    "hash": "75897fad3d7c75653d8f4763349e00960c6a17b2e0ec06a294eefc54deb18bd2",
+    "hash": "5ab33863a36e5a2df6b164d0310fba7497939b0a00a55d276e09d2bf41decc95",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-11-16T07:14:00+00:00"
+    "modified": "2026-12-07T12:19:11+00:00"
   },
   "/privacy/": {
     "hash": "a26e293f92bdad6fa4957e68dc55bd5a6535b28b0918fe97bf9af0bef39dc888",
@@ -80,8 +80,18 @@
     "modified": "2026-11-16T07:14:00+00:00"
   },
   "/services/seo-ai-search/": {
-    "hash": "c54a0b05cce3172c02e4893b2e5d904926ebfc80de5a512c063870a0f9b824c8",
+    "hash": "a76869f2a69ea12efeda16643e1974306330095e2539512f603c5451d83ea3dd",
     "published": "2026-12-07T12:12:34+00:00",
-    "modified": "2026-12-07T12:12:34+00:00"
+    "modified": "2026-12-07T12:19:11+00:00"
+  },
+  "/guides/get-business-found-on-chatgpt/": {
+    "hash": "c4de2b5935551a61fb99024dbdec091d1477341bf2edef1ea62342f6936a558a",
+    "published": "2026-12-07T12:19:11+00:00",
+    "modified": "2026-12-07T12:19:11+00:00"
+  },
+  "/guides/website-not-generating-leads/": {
+    "hash": "8ef2155ee42ab47fd621e17b73cac7324c1c2eb6baa0e023aad553efcafb2ec5",
+    "published": "2026-12-07T12:19:11+00:00",
+    "modified": "2026-12-07T12:19:11+00:00"
   }
 }

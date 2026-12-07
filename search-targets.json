@@ -1,0 +1,151 @@
+{
+  "researched_on": "2026-12-07",
+  "method": "Qualitative review of current public search results and customer language, mapped to the actual services. Priorities reflect intent and fit, not measured demand.",
+  "limitations": [
+    "No Keyword Planner, paid keyword database or Search Console performance export was used.",
+    "Search volume, keyword difficulty and current ranking positions are unknown.",
+    "These are target phrases, not claims that the site ranks for them."
+  ],
+  "pages": [
+    {
+      "url_path": "/",
+      "primary_target": "AI consultant Melbourne",
+      "related_targets": [
+        "AI consultant for small business",
+        "AI help for small business Melbourne",
+        "someone to help me use AI in my business"
+      ],
+      "intent": "Hire personal, practical help",
+      "priority": "Primary",
+      "basis": "Local consulting results and the user’s audience brief"
+    },
+    {
+      "url_path": "/services/ai-workflow-automation/",
+      "primary_target": "AI automation Melbourne",
+      "related_targets": [
+        "business automation for small business",
+        "automate business admin",
+        "AI workflow automation Melbourne"
+      ],
+      "intent": "Hire implementation help",
+      "priority": "Primary",
+      "basis": "Local automation service results; existing offer"
+    },
+    {
+      "url_path": "/services/seo-ai-search/",
+      "primary_target": "SEO consultant Melbourne",
+      "related_targets": [
+        "small business SEO Melbourne",
+        "AI search optimisation Melbourne",
+        "ChatGPT SEO consultant"
+      ],
+      "intent": "Hire help attracting customers",
+      "priority": "Primary",
+      "basis": "Local SEO and AI-search consultant results"
+    },
+    {
+      "url_path": "/guides/getting-started-with-ai/",
+      "primary_target": "how to use AI in my small business",
+      "related_targets": [
+        "where to start with AI in business",
+        "who can set up AI for my small business",
+        "AI for non technical business owners"
+      ],
+      "intent": "Understand the first step and find help",
+      "priority": "Primary",
+      "basis": "Owner discussion language, beginner support programmes and consulting FAQs"
+    },
+    {
+      "url_path": "/guides/website-not-generating-leads/",
+      "primary_target": "website not generating leads",
+      "related_targets": [
+        "website traffic but no enquiries",
+        "how to get more enquiries from my website"
+      ],
+      "intent": "Diagnose a business problem",
+      "priority": "Primary",
+      "basis": "Search results with diagnostic guides and owner discussions"
+    },
+    {
+      "url_path": "/guides/get-business-found-on-chatgpt/",
+      "primary_target": "how to get my business found on ChatGPT",
+      "related_targets": [
+        "get business recommended by ChatGPT",
+        "how to appear in AI search"
+      ],
+      "intent": "Understand discovery in AI answers",
+      "priority": "Primary",
+      "basis": "AI-search service results and question-led search results"
+    },
+    {
+      "url_path": "/guides/reduce-business-admin/",
+      "primary_target": "how to reduce business admin",
+      "related_targets": [
+        "reduce paperwork small business",
+        "save time on business admin"
+      ],
+      "intent": "Find ways to save time",
+      "priority": "Supporting",
+      "basis": "Existing relevant guide and small business AI use cases"
+    },
+    {
+      "url_path": "/guides/ai-consulting-cost/",
+      "primary_target": "AI consultant cost small business",
+      "related_targets": [
+        "AI consulting cost Australia",
+        "how much does AI automation cost"
+      ],
+      "intent": "Compare scope and cost before enquiring",
+      "priority": "Supporting",
+      "basis": "Cost-guide results; no invented price ranges added"
+    },
+    {
+      "url_path": "/services/business-systems-integration/",
+      "primary_target": "business systems integration Melbourne",
+      "related_targets": [
+        "connect business software",
+        "stop duplicate data entry"
+      ],
+      "intent": "Hire help connecting existing tools",
+      "priority": "Supporting",
+      "basis": "Existing relevant service; natural problem language"
+    },
+    {
+      "url_path": "/services/custom-business-apps/",
+      "primary_target": "custom business apps Melbourne",
+      "related_targets": [
+        "replace business software",
+        "reduce software subscription costs"
+      ],
+      "intent": "Assess a software replacement",
+      "priority": "Supporting",
+      "basis": "Existing service and Ben’s documented subscription experience"
+    }
+  ],
+  "evidence_urls": [
+    "https://regulationcollective.com/ai-consultant",
+    "https://clairea.ai/",
+    "https://onautopilot.com.au/services/ai-consulting-melbourne/",
+    "https://www.spacewolf.au/services/ai-marketing/ai-search-optimisation",
+    "https://www.nathantong.com.au/",
+    "https://mergeforge.com.au/blog/website-not-generating-leads",
+    "https://www.reddit.com/r/ausbusiness/comments/1u0196c/has_anyone_actually_saved_money_using_ai_in_their/",
+    "https://www.reddit.com/r/AiForSmallBusiness/comments/1sachgc/want_to_implement_ai_into_my_business_and_dont/"
+  ],
+  "implementation": [
+    "Keep existing URLs and give each page a distinct primary topic.",
+    "Use natural titles, descriptions, page copy and internal links.",
+    "Link new diagnostic guides from the homepage and to the relevant service.",
+    "Keep rankings and AI recommendations framed as goals, not guarantees."
+  ],
+  "measurement_next_step": {
+    "source": "Existing verified Search Console property and GA4 property; account performance not accessed during this update.",
+    "review": "After sufficient data accumulates, compare non-brand query impressions, clicks, CTR and landing pages, then review actual qualified enquiries.",
+    "segmentation": [
+      "Australia",
+      "mobile and desktop",
+      "AI-help queries versus SEO/AI-search queries"
+    ],
+    "caution": "Search Console measures visibility of this site; it is not a total-market keyword volume tool. Low sample sizes, seasonality and indexing delays affect interpretation."
+  }
+}

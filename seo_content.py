@@ -3,14 +3,14 @@
 SERVICES = [
 {'slug': 'seo-ai-search',
  'name': 'SEO & AI search visibility',
- 'title': 'SEO & AI Search Optimisation Melbourne | Ben Young',
- 'heading': 'Get found by people who need what you do.',
+ 'title': 'SEO Consultant Melbourne & AI Search | Ben Young',
+ 'heading': 'SEO &amp; AI search optimisation for small business.',
  'description': 'Attract more inbound enquiries with SEO and AI search optimisation. Ben Young helps Melbourne '
                 'businesses improve visibility in Google, ChatGPT and AI answers.',
- 'intro': 'Getting your business found is my superpower. I help business owners improve their visibility on Google and '
+ 'intro': 'Getting your business found is my superpower. I’m an SEO consultant in Melbourne, helping business owners improve their visibility on Google and '
           'in AI search answers, then turn that attention into enquiries. We start with your customers, your services '
           'and the work you want more of.',
- 'guide': None,
+ 'guide': 'get-business-found-on-chatgpt',
  'body': '<h2>Your next customer needs to find you first</h2>\n'
          '<p>You can be excellent at what you do and still be hard to find online. I work on the path from someone '
          'searching for help to finding your business, understanding why you’re a good fit and getting in touch.</p>\n'
@@ -88,8 +88,8 @@ SERVICES = [
     {
         'slug': 'ai-workflow-automation',
         'name': 'AI workflow automation',
-        'title': 'AI Workflow Automation Melbourne | Ben Young',
-        'heading': 'You don’t need to understand AI to benefit from it.',
+        'title': 'AI Automation Melbourne for Small Business | Ben Young',
+        'heading': 'AI automation for small business. Made practical.',
         'description': 'Spend less time on reports, enquiries and repetitive admin. Ben Young builds practical AI workflows for Melbourne small businesses and trades. Start with one task.',
         'intro': 'Hearing about what other businesses are doing with AI but unsure where to start? I’ll meet with you, learn how your business works and find practical ways to reduce repetitive work. Then I’ll help build and test the solution with your team.',
         'guide': 'ai-workflow-automation',
@@ -142,18 +142,18 @@ SERVICES = [
 ]
 
 GUIDE_META = {
-    'getting-started-with-ai': ('AI for Small Business: Where to Start | Ben Young', 'Know AI could help your business but unsure where to start? Learn how to find one time-consuming task, run a small pilot and check whether it actually saves time.'),
+    'getting-started-with-ai': ('How to Use AI in Your Small Business | Ben Young', 'Know AI could help your business but unsure where to start? Learn how to find one time-consuming task, run a small pilot and check whether it actually saves time.'),
     'ai-for-trade-businesses': ('AI for Trade Businesses in Melbourne | Ben Young', 'Still doing paperwork after the job is done? Explore practical AI uses for trade businesses, from site notes and job reports to smoother handovers to the office.'),
     'connect-business-systems': ('Stop Duplicate Data Entry Between Apps | Ben Young', 'Entering the same customer details twice? Learn how to connect your business apps, keep records consistent and handle errors without replacing every system.'),
     'ai-workflow-automation': ('How AI Workflow Automation Works | Ben Young', 'See how an AI workflow turns rough job notes into a draft report. Learn where human review fits and how to measure time saved before automating more work.'),
     'custom-business-apps': ('Is a Custom Business App Worth It? | Ben Young', 'Would a custom app solve your software workarounds? Compare the benefits, build costs, ownership and ongoing support before deciding what your business needs.'),
     'replace-job-management-software': ('Replace Job Management Software? A Guide | Ben Young', 'Frustrated with your job management software? Work through what to keep, connect or replace, including data exports, running costs and a safe migration plan.'),
-    'ai-consulting-cost': ('AI Consulting Costs for Small Business | Ben Young', 'What does AI consulting cost a small business? Understand what affects the quote, which ongoing fees to include and how to scope a useful first project.'),
-    'reduce-business-admin': ('How to Reduce Small Business Admin | Ben Young', 'Too much time on admin and not enough on your business? Find the double-handling, choose a practical first fix and compare automation, AI and better processes.'),
+    'ai-consulting-cost': ('AI Consultant Costs for Small Business | Ben Young', 'What does AI consulting cost a small business? Understand what affects the quote, which ongoing fees to include and how to scope a useful first project.'),
+    'reduce-business-admin': ('Reduce Business Admin with AI & Automation | Ben Young', 'Too much time on admin and not enough on your business? Find the double-handling, choose a practical first fix and compare automation, AI and better processes.'),
 }
 
 EXTRA_GUIDES = [
-('ai-consulting-cost', 'Planning a project', 'What affects the cost of AI consulting?', GUIDE_META['ai-consulting-cost'][1], '''
+('ai-consulting-cost', 'Planning a project', 'How much does an AI consultant cost for a small business?', GUIDE_META['ai-consulting-cost'][1], '''
 <p>The useful question is what a specific improvement will cost to build and run. “AI for my business” can mean a short discovery exercise, one automation or a custom operational app. Those are different projects, so a meaningful quote starts with a defined task and outcome.</p>
 <h2>Separate the first project from the ongoing costs</h2>
 <p>A proposal should make clear what is included in discovery, development, testing and rollout. It should also explain what happens after launch. Hosting, AI usage, automation subscriptions, maintenance and support may continue even if some existing software subscriptions disappear.</p>
