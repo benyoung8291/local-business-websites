@@ -42,6 +42,9 @@ SERVICES = [
          '<p>Show me your website and tell me about the customers you’d like to attract. I’ll review where you are '
          'now, explain the opportunities in plain English and recommend a practical starting point. We agree the scope '
          'and cost before work begins.</p>\n'
+         '<p>If you need a new website, I also build <a href="/websites/">small business websites</a> for $0 upfront. '
+         'Standard is $149 a month ex GST and Growth is $249 a month ex GST. GST is added on top. Growth includes weekly '
+         'search improvements, which I review before they go live.</p>\n'
          '<p>If handling more enquiries would put pressure on your team, we can also look at <a '
          'href="/services/ai-workflow-automation/">AI workflows</a> and <a '
          'href="/services/business-systems-integration/">connected systems</a> to make the work behind each enquiry '
@@ -55,7 +58,8 @@ SERVICES = [
            'search tools. It works alongside improving your visibility in Google search.'),
           ('Do I need a new website?',
            'Not necessarily. We’ll review your current site first. Clearer content, stronger service pages and '
-           'technical improvements may be the right starting point.'),
+           'technical improvements may be the right starting point. If a new site is the better move, the '
+           '<a href="/websites/">monthly website plans</a> start at $149 a month ex GST, with nothing to pay upfront.'),
           ('How long does it take?',
            'That depends on your starting point, competition and the work required. Search visibility builds over '
            'time. We’ll agree priorities and review progress without promising an overnight result.')]},
