@@ -43,7 +43,7 @@ SERVICES = [
          'now, explain the opportunities in plain English and recommend a practical starting point. We agree the scope '
          'and cost before work begins.</p>\n'
          '<p>If you need a new website, I also build <a href="/websites/">small business websites</a> for $0 upfront. '
-         'Standard is $149 a month ex GST and Growth is $249 a month ex GST. GST is added on top. Growth includes weekly '
+         'Standard is $149 a month ex GST and Growth is $249 a month ex GST. Growth includes weekly '
          'search improvements, which I review before they go live.</p>\n'
          '<p>If handling more enquiries would put pressure on your team, we can also look at <a '
          'href="/services/ai-workflow-automation/">AI workflows</a> and <a '
