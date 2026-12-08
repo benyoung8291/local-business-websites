@@ -87,6 +87,8 @@ WEBSITE_FAQS = [
 ('Will my website get onto the first page of Google?', 'That is the goal, and your website is built and improved with it in mind. No one can honestly guarantee a ranking, because search engines decide results and competition differs in every industry and area. What you get is a site that is search-friendly from day one and keeps improving based on real data, month after month.'),
 ('I already have a website. Can you replace it?', 'Yes. If your current website is outdated, slow or not bringing in enquiries, I can build you a new one and move across anything worth keeping.'),
 ('Do I need to be technical?', 'Not at all. You know your business and your customers. I handle the design, the build and the technical side, and explain anything you want to know in plain English.'),
+('Who owns my domain name?', 'You do, always. You purchase your domain name (your web address, such as yourbusiness.com.au) in your own name. I’ll give you simple step-by-step instructions to connect it to your new website, or you can give me access and I’ll set it up for you. Because the domain is yours, you stay in control: you can point it away from the website I build for you at any time.'),
+('Is there a contract or minimum term?', 'No. I don’t like being locked into contracts, so I don’t lock my customers in either. There is no minimum term, and you can cancel the service at any time. For the best results, I recommend staying with it for at least 12 months. SEO takes time: most businesses won’t start seeing results until a few months in, and the gains build from there.'),
 ('How do I get started?', 'Send me a message using the form below. I’ll get back to you to arrange a coffee in Melbourne or a call, learn about your business and explain exactly how it would work for you.'),
 ]
 websites = (ROOT/'templates/websites.html').read_text()
@@ -99,7 +101,7 @@ WEBSITES_DESC = 'A new website for your small business with $0 upfront. One mont
 page(WEBSITES_PATH, 'Small Business Websites, $0 Upfront | Ben Young', WEBSITES_DESC, websites,
      [{'@type':'Service','@id':ORIGIN+WEBSITES_PATH+'#service','name':'Small business website design with ongoing AI SEO','serviceType':'Website design and search engine optimisation','description':WEBSITES_DESC,'url':ORIGIN+WEBSITES_PATH,'provider':{'@id':ORIGIN+'/#business'},'areaServed':{'@type':'Country','name':'Australia'},'mainEntityOfPage':{'@id':ORIGIN+WEBSITES_PATH+'#webpage'}},
       breadcrumb_schema(ORIGIN, WEBSITES_PATH, [('Home','/'), ('Small business websites',None)])],
-     styles=('/assets/websites.css?v=3',))
+     styles=('/assets/websites.css?v=4',))
 
 for slug,cat,title,desc,body in GUIDES: article('/guides/'+slug+'/',title,desc,body,cat)
 

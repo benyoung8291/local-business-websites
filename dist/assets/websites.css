@@ -117,6 +117,7 @@
 .ws-ticks li{display:flex;gap:12px;align-items:center}
 .ws-ticks li:before{content:'✓';display:grid;place-items:center;flex:0 0 26px;height:26px;border-radius:50%;background:var(--green);font-size:13px;font-weight:700}
 .ws-price-foot{font-size:14px;line-height:1.5;color:#4b5246}
+.ws-price-foot a{text-decoration:underline;text-underline-offset:3px}
 
 /* Process */
 .ws-process{background:var(--cream)}
