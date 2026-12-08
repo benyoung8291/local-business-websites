@@ -1,8 +1,8 @@
 {
   "/": {
-    "hash": "896d703b57606a5d43a7d53bb3fae869d459808b93a3acb170efaed55d87b9f8",
+    "hash": "2d24a01837226d7f88acd2112f9b780460d127665a55371e9ce9432f9b8b54c7",
     "published": "2026-11-16T06:06:50+00:00",
-    "modified": "2026-12-07T12:19:11+00:00"
+    "modified": "2026-12-08T10:44:04+00:00"
   },
   "/services/business-systems-integration/": {
     "hash": "8cbc4b92ca1fd34a5e7cf799d1909bda6e37cdfeadb2333fdd8eb9ac9de3171f",
@@ -80,9 +80,9 @@
     "modified": "2026-11-16T07:14:00+00:00"
   },
   "/services/seo-ai-search/": {
-    "hash": "a76869f2a69ea12efeda16643e1974306330095e2539512f603c5451d83ea3dd",
+    "hash": "45f0b492431e0d77e4083bbc7927299644d6eb99efab14bc64d1c1877db0635b",
     "published": "2026-12-07T12:12:34+00:00",
-    "modified": "2026-12-07T12:19:11+00:00"
+    "modified": "2026-12-08T10:44:04+00:00"
   },
   "/guides/get-business-found-on-chatgpt/": {
     "hash": "c4de2b5935551a61fb99024dbdec091d1477341bf2edef1ea62342f6936a558a",
@@ -95,8 +95,8 @@
     "modified": "2026-12-07T12:19:11+00:00"
   },
   "/websites/": {
-    "hash": "b5c18372859d99f35b7ce4bfa66faeb4089dc00570f08a29ddef673e245fa60f",
+    "hash": "3f76a98e1e82ce632da3e2c1f9e138403f398fdf17e80ead6f26b23aa3d78e3d",
     "published": "2026-12-08T06:35:23+00:00",
-    "modified": "2026-12-08T06:51:24+00:00"
+    "modified": "2026-12-08T10:46:40+00:00"
   }
 }

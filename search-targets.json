@@ -1,10 +1,11 @@
 {
-  "researched_on": "2026-12-07",
+  "researched_on": "2026-12-08",
   "method": "Qualitative review of current public search results and customer language, mapped to the actual services. Priorities reflect intent and fit, not measured demand.",
   "limitations": [
     "No Keyword Planner, paid keyword database or Search Console performance export was used.",
     "Search volume, keyword difficulty and current ranking positions are unknown.",
-    "These are target phrases, not claims that the site ranks for them."
+    "These are target phrases, not claims that the site ranks for them.",
+    "The /websites/ phrases were added with the subscription offer on 2026-12-08. They match the page’s own pricing language. Search volume was not measured."
   ],
   "pages": [
     {
@@ -18,6 +19,18 @@
       "intent": "Hire personal, practical help",
       "priority": "Primary",
       "basis": "Local consulting results and the user’s audience brief"
+    },
+    {
+      "url_path": "/websites/",
+      "primary_target": "small business website monthly fee Australia",
+      "related_targets": [
+        "website design no upfront cost",
+        "subscription website for small business",
+        "small business website $149 a month"
+      ],
+      "intent": "Get a looked-after website without a large upfront bill",
+      "priority": "Primary",
+      "basis": "The subscription website offer. Phrases match the published plans, not measured search volume."
     },
     {
       "url_path": "/services/ai-workflow-automation/",
